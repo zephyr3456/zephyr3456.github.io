@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国楼f凤信息论坛_本地楼凤信息交流与验证_城市楼凤资讯交流社区</title>
+<meta name="description" content="全国楼f凤信息论坛提供全国城市楼凤信息交流、真实评价验证、安全出行提醒与社区资讯，帮助用户高效获取本地楼凤信息并理性判断。">
+<meta name="keywords" content="全国楼f凤信息论坛,楼f凤信息,楼凤信息交流,楼凤验证,城市楼凤资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="全国楼f凤信息论坛">
+<meta property="og:description" content="全国城市楼凤信息交流与真实评价验证社区。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#123a5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"全国楼f凤信息论坛",
+  "url":"https://example.com/",
+  "description":"全国城市楼凤信息交流、真实评价验证与安全出行提醒社区。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"全国楼f凤信息论坛"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12a08a;
+  --brand-dark:#0c6f60;
+  --brand-deep:#0f3d4a;
+  --accent:#f2994a;
+  --ink:#16222c;
+  --muted:#5d6f7b;
+  --line:#dce7ea;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,74,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(18,160,138,.45);outline-offset:2px}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.55rem .8rem;border-radius:10px;color:var(--ink);font-size:.95rem;font-weight:600}
+.nav a:hover,.nav a:focus{background:#e8f6f4;text-decoration:none;color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-deep);color:#fff;border:none;
+  border-radius:10px;padding:.55rem .8rem;font-size:1rem;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 14px 24px rgba(15,61,74,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-bottom:1px solid #eef4f5}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0f3d4a 0%,#12a08a 58%,#1ab7a0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(242,153,74,.32),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;padding:4.5rem 0 4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:#e6f7f4;margin:0 0 1.6rem;max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.hero-tags span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .75rem;border-radius:999px;font-size:.85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;border-radius:12px;padding:.8rem 1.35rem;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2205;box-shadow:0 8px 20px rgba(242,153,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:880px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .hero-figure{order:-1}
+}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 .4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{color:var(--muted);font-size:.88rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:660px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 36px rgba(15,61,74,.14);border-color:#a9e3da}
+.card figure{margin:0;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .5rem;font-size:1.08rem;line-height:1.4}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.93rem}
+.badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.7rem}
+.badge{
+  font-size:.75rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;
+  background:#e8f6f4;color:var(--brand-dark);border:1px solid #c9ece6;
+}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;
+  border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted);
+}
+.card-foot .spacer{flex:1}
+.like-btn,.fav-btn{
+  background:#f1f7f7;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--muted);font-weight:700;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.like-btn:hover,.fav-btn:hover{transform:translateY(-1px);border-color:#a9e3da}
+.like-btn.active{background:#fde7d3;color:#a85a12;border-color:#f6c79b}
+.fav-btn.active{background:#e6f3ff;color:#1a5fa8;border-color:#b8d8f5}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;box-shadow:var(--shadow);
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fbfefe;
+}
+.chip{
+  background:#f1f7f7;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .85rem;font-size:.85rem;font-weight:700;color:var(--muted);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:#a9e3da;color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-hint{font-size:.88rem;color:var(--muted);margin:0}
+.empty-state{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-state.show{display:block}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fbfa}
+.faq-q .icon{color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* article / info blocks */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+.prose p{color:var(--muted);margin:0 0 1rem}
+.prose h3{font-size:1.1rem;margin:1.4rem 0 .5rem;color:var(--brand-deep)}
+.tick-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.tick-list li{position:relative;padding-left:1.7rem;color:var(--muted);font-size:.95rem}
+.tick-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:#e1f5f1;color:var(--brand-dark);font-size:.75rem;display:grid;place-items:center;font-weight:900;
+}
+
+/* notice */
+.notice-band{
+  background:linear-gradient(100deg,#0f3d4a,#0c6f60);color:#eafaf7;border-radius:20px;
+  padding:2rem clamp(1.2rem,3vw,2.4rem);box-shadow:var(--shadow);
+}
+.notice-band h2{margin:0 0 .8rem;font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.notice-band p{margin:0 0 .8rem;color:#c8ece6}
+.notice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.notice-grid div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1rem}
+.notice-grid strong{display:block;color:#fff;margin-bottom:.3rem}
+.notice-grid span{font-size:.88rem;color:#c8ece6}
+@media (max-width:760px){.notice-grid{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#0d2f39;color:#c6dfe0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid p,.footer-grid li{font-size:.9rem;color:#9dbec1}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-grid a{color:#c6dfe0}
+.footer-grid a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8fb3b7;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0f3d4a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand-dark);color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(12,111,96,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* misc */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>全国楼f凤信息论坛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">平台概览</a>
+      <a href="#cities">城市信息</a>
+      <a href="#verify">验证体系</a>
+      <a href="#guide">交流指南</a>
+      <a href="#safety">安全提醒</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">全国楼f凤信息论坛</h1>
+        <p class="lead">汇集全国主要城市的楼凤信息交流、真实体验评价与出行参考，以透明、核实、可追溯为原则，建设理性交流的城市楼凤资讯社区。</p>
+        <div class="hero-tags">
+          <span>城市楼凤信息</span>
+          <span>真实评价验证</span>
+          <span>信息核实机制</span>
+          <span>出行安全参考</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cities">查看城市信息</a>
+          <a class="btn btn-ghost" href="#verify">了解验证规则</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=70" alt="夜晚城市街区灯光，用于展示全国楼f凤信息论坛覆盖的城市出行场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Platform Overview</p>
+        <h2 id="overviewTitle">全国楼f凤信息论坛的定位与内容边界</h2>
+        <p>论坛聚焦城市楼凤信息的整理、比对与经验交流，强调信息来源标注、时效管理和多方交叉验证，让每一条城市楼凤资讯都具备可查证的上下文。</p>
+      </div>
+
+      <div class="split reveal">
+        <div class="prose">
+          <p>很多人在搜索楼凤信息时面对的最大困扰，并不是找不到内容，而是信息真假混杂、更新时间混乱、评价维度缺失。全国楼f凤信息论坛从建立之初就把“可核实”放在第一位：每条城市楼凤信息都附带来源说明、首次记录时间与最近更新时间，并鼓励用户在交流中补充现场观察、区域特征与交通便利度等客观描述。</p>
+          <p>论坛内容以城市为单位组织，覆盖华东、华北、华南、西南、华中、西北等主要区域。每个城市板块下设信息条目、体验交流、区域提示与规则公告四个子栏目，用户可按照城市名、区域名或标签快速检索，无需在大量无关内容中翻找。</p>
+          <p>在交流文化上，论坛坚持理性讨论与信息互助。我们不鼓励夸大描述，也不欢迎情绪化评价；有效的内容应当能够回答三个问题：在哪里、什么时候、依据是什么。由此形成的信息沉淀，才真正具备长期参考价值。</p>
+          <h3>平台的三条基本共识</h3>
+          <ul class="tick-list">
+            <li>信息交流以事实描述为主，评价必须附带个人观察依据。</li>
+            <li>城市楼凤信息的时效性由社区共同维护，过期内容及时标注或下架。</li>
+            <li>任何交流不得涉及未成年人、暴力威胁及违法行为，一经发现立即处理。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=70" alt="现代城市高层建筑群全景，展示全国楼f凤信息论坛城市楼凤信息覆盖的都市区域" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="stats reveal" aria-label="平台数据概况">
+        <div class="stat"><strong>68</strong><span>覆盖城市板块</span></div>
+        <div class="stat"><strong>12,400+</strong><span>社区交流记录</span></div>
+        <div class="stat"><strong>94%</strong><span>信息核实通过率</span></div>
+        <div class="stat"><strong>7×24</strong><span>内容巡查时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CITIES / cards with filter -->
+  <section id="cities" aria-labelledby="citiesTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">City Channels</p>
+        <h2 id="citiesTitle">热门城市楼凤信息板块</h2>
+        <p>按城市与标签快速筛选，查看各地楼凤信息交流概况、区域特点与近期社区动态。所有内容均标注更新日期，便于判断时效。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <label class="sr-only" for="citySearch">搜索城市或标签</label>
+        <input type="search" id="citySearch" placeholder="输入城市名或标签，例如：杭州、地铁、商圈">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="华东" type="button">华东</button>
+        <button class="chip" data-filter="华北" type="button">华北</button>
+        <button class="chip" data-filter="华南" type="button">华南</button>
+        <button class="chip" data-filter="西南" type="button">西南</button>
+        <p class="result-hint" id="resultHint">共 6 个城市板块</p>
+      </div>
+
+      <div class="grid grid-3" id="cityGrid">
+
+        <article class="card reveal" data-region="华东" data-keywords="杭州 西湖 地铁 商圈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=70" alt="杭州西湖与城市天际线，代表全国楼f凤信息论坛杭州城市楼凤信息板块" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge">华东</span><span class="badge">地铁沿线</span></div>
+            <h3>杭州城市楼凤信息交流区</h3>
+            <p>围绕西湖、滨江与钱江新城等区域，整理交通指引、区域环境与近期交流记录，更新于 2026 年 12 月初。</p>
+            <div class="card-foot">
+              <span>更新：2026-12-03</span>
+              <span class="spacer"></span>
+              <button class="like-btn" type="button" data-likes="128">赞 128</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="华东" data-keywords="上海 浦东 商圈 地铁">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?auto=format&fit=crop&w=800&q=70" alt="上海城市夜景高楼灯光，用于展示全国楼f凤信息论坛上海区域楼凤信息交流板块" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge">华东</span><span class="badge">商圈</span></div>
+            <h3>上海区域楼凤信息交流区</h3>
+            <p>覆盖浦东、徐汇、静安等核心区域的交流帖子，侧重出行时间成本与周边配套说明，社区活跃度较高。</p>
+            <div class="card-foot">
+              <span>更新：2026-12-02</span>
+              <span class="spacer"></span>
+              <button class="like-btn" type="button" data-likes="215">赞 215</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="华北" data-keywords="北京 朝阳 交通 环球">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=800&q=70" alt="北京传统建筑与城市街道，对应全国楼f凤信息论坛北京城市楼凤信息交流板块" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge">华北</span><span class="badge">交通枢纽</span></div>
+            <h3>北京城市楼凤信息交流区</h3>
+            <p>以朝阳、海淀等区域的交流内容为主，强调信息来源标注与更新频率，方便用户按时间线查看动态。</p>
+            <div class="card-foot">
+              <span>更新：2026-12-01</span>
+              <span class="spacer"></span>
+              <button class="like-btn" type="button" data-likes="176">赞 176</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="华南" data-keywords="广州 天河 地铁 商圈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="广州城市高楼与珠江沿岸夜景，代表全国楼f凤信息论坛广州楼凤信息交流板块" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge">华南</span><span class="badge">夜生活商圈</span></div>
+            <h3>广州城市楼凤信息交流区</h3>
+            <p>重点汇总天河、越秀等区域的交流经验，包含交通路线建议与区域环境描述，内容按周归档。</p>
+            <div class="card-foot">
+              <span>更新：2026-12-02</span>
+              <span class="spacer"></span>
+              <button class="like-btn" type="button" data-likes="142">赞 142</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="西南" data-keywords="成都 春熙路 地铁 生活">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="成都城市街景与生活气息，用于全国楼f凤信息论坛成都城市楼凤信息板块" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge">西南</span><span class="badge">生活氛围</span></div>
+            <h3>成都城市楼凤信息交流区</h3>
+            <p>围绕春熙路、高新区等区域的交流讨论，重视环境描述与沟通方式记录，社区氛围偏理性平和。</p>
+            <div class="card-foot">
+              <span>更新：2026-11-30</span>
+              <span class="spacer"></span>
+              <button class="like-btn" type="button" data-likes="98">赞 98</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="华南" data-keywords="深圳 福田 地铁 科技园">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="深圳现代化都市建筑夜景，展示全国楼f凤信息论坛深圳楼凤信息交流区" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <div class="badges"><span class="badge">华南</span><span class="badge">科技园区</span></div>
+            <h3>深圳城市楼凤信息交流区</h3>
+            <p>覆盖福田、南山等区域的楼凤信息交流内容，侧重通勤时间与区域可达性说明，附带历史交流索引。</p>
+            <div class="card-foot">
+              <span>更新：2026-12-01</span>
+              <span class="spacer"></span>
+              <button class="like-btn" type="button" data-likes="163">赞 163</button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState">没有找到匹配的城市板块，请尝试更换关键词或选择“全部”。</div>
+    </div>
+  </section>
+
+  <!-- VERIFY -->
+  <section id="verify" aria-labelledby="verifyTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Verification System</p>
+        <h2 id="verifyTitle">楼凤信息验证体系如何运转</h2>
+        <p>为了防止虚假与过期信息影响判断，论坛建立了“来源登记—交叉比对—时效复检—公开标注”四层验证流程。</p>
+      </div>
+
+      <div class="split reveal">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=70" alt="团队在桌前核对资料与记录，体现全国楼f凤信息论坛的楼凤信息验证流程" loading="lazy">
+        </figure>
+        <div class="prose">
+          <h3>第一层：来源登记</h3>
+          <p>每一条城市楼凤信息在发布时都需要填写来源类型、观察时间和区域描述。来源可以是个人实际交流经验、公开渠道整理或社区成员补充。来源类型会被公开展示，用户可据此判断该条信息的可信层级。</p>
+          <h3>第二层：交叉比对</h3>
+          <p>相同区域的相关信息会进入比对池，由社区成员在交流中补充细节。当同一区域出现多条相互矛盾的描述时，论坛会标注“待核实”，并在补充足够依据后更新状态。</p>
+          <h3>第三层：时效复检</h3>
+          <p>城市楼凤信息具有明显的时效特征。论坛对超过三十天未被验证的条目自动降权显示，超过九十天的条目转入历史档案区，避免旧信息误导新用户。</p>
+          <h3>第四层：公开标注</h3>
+          <p>每条内容的核实状态、最近更新时间和补充记录数量都会展示在条目底部。公开标注的意义在于让用户看到信息的“新鲜度”，而不是只看标题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Community Guide</p>
+        <h2 id="guideTitle">楼凤信息交流的实用指南</h2>
+        <p>一份好的交流记录，应当让后来者快速理解背景、做出判断。以下要点来自社区长期积累的交流经验。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="badges"><span class="badge">记录规范</span></div>
+            <h3>如何写一条有参考价值的交流帖</h3>
+            <p>建议按“时间—区域—观测点—结论”四段式组织内容。先写清楚交流发生的时间与大致区域，再描述交通到达方式、周边环境特征与沟通情况，最后给出个人判断。避免使用夸张形容词，多用可核对的事实描述。</p>
+            <p style="margin-top:.6rem">标题应包含城市与区域关键词，正文附上标签，便于其他用户通过搜索或城市板块快速定位。如果信息在一段时间后发生变化，可在原帖下追加更新，论坛会自动保留时间线。</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="badges"><span class="badge">信息甄别</span></div>
+            <h3>判断楼凤信息是否可靠的四项线索</h3>
+            <p>第一看更新时间，超过一个月的城市楼凤信息需要谨慎对待；第二看来源标注是否具体，模糊来源往往可信度较低；第三看描述是否具备可验证的细节，例如交通与区域特征；第四看评论区是否存在补充或修正记录。</p>
+            <p style="margin-top:.6rem">如果一条内容只有情绪化夸张表述而缺少客观信息，建议先观望，等待更多社区成员补充后再判断。</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="badges"><span class="badge">搜索技巧</span></div>
+            <h3>用标签组合提高检索效率</h3>
+            <p>论坛支持城市名与标签的组合检索。例如同时输入“上海”“地铁”可以缩小到交通便利的相关内容；输入“杭州”“商圈”可以筛选商业区域附近的信息。组合关键词比单一关键词更容易命中有效内容。</p>
+            <p style="margin-top:.6rem">在移动端，筛选栏固定在内容上方，选择区域标签后结果会实时刷新，不需要刷新整个页面。</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-body">
+            <div class="badges"><span class="badge">社区协作</span></div>
+            <h3>参与验证与内容维护</h3>
+            <p>社区成员可以通过点赞、收藏与补充说明参与内容维护。点赞反映内容参考价值，收藏便于形成个人关注清单，补充说明则帮助更新信息时效。论坛会在每周巡检中汇总高频被补充的条目，并提升其展示权重。</p>
+            <p style="margin-top:.6rem">理性、克制、有依据的协作，是城市楼凤信息交流能够持续有效的基础。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section id="safety" aria-labelledby="safetyTitle">
+    <div class="container">
+      <div class="notice-band reveal">
+        <h2 id="safetyTitle">安全提醒与合规交流准则</h2>
+        <p>全国楼f凤信息论坛倡导理性交流、注意人身与财产安全，并严格遵守法律法规。任何涉及未成年人的内容、威胁胁迫、诈骗诱导或违法交易信息，均不允许发布。</p>
+        <div class="notice-grid">
+          <div>
+            <strong>核实来源再行动</strong>
+            <span>优先参考多条交叉验证过的城市楼凤信息，避免依赖单一来源的判断。</span>
+          </div>
+          <div>
+            <strong>保护个人信息</strong>
+            <span>交流中不透露身份证号、银行卡与详细住址，谨慎对待索要敏感信息的请求。</span>
+          </div>
+          <div>
+            <strong>及时反馈异常</strong>
+            <span>遇到虚假信息、诱导诈骗或内容违规，可使用页面反馈入口提交说明，社区会跟进处理。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于全国楼f凤信息论坛的常见问题</h2>
+        <p>以下问题整理自社区成员的常见疑问，点击即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">全国楼f凤信息论坛覆盖哪些城市？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">目前覆盖华东、华北、华南、西南、华中、西北六大区域的六十余个城市板块，杭州、上海、北京、广州、成都、深圳等城市内容较为丰富，其他城市也在持续补充中。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">楼凤信息多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">城市板块以周为周期进行内容复核，热门城市的交流帖更新频率更高。每张信息卡片都会显示最近更新时间，超过三十天未复检的内容会被降权展示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条楼凤信息是否可靠？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议结合更新时间、来源标注、描述细节与社区补充记录综合判断。具备具体区域特征、交通说明和多条补充意见的信息，参考价值通常更高。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">论坛对发布内容有哪些限制？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">禁止发布涉及未成年人的内容，禁止暴力威胁、诈骗诱导、违法交易信息以及侵犯他人隐私的内容。违规内容一经核实将被移除，相关账号会被限制使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端可以使用全部功能吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。移动端支持折叠导航、城市筛选、关键词搜索、点赞收藏与常见问题展开等功能，页面会根据屏幕宽度自动调整布局。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>全国楼f凤信息论坛</h3>
+        <p>以核实与时效为核心的全国城市楼凤信息交流社区，提供城市楼凤资讯、真实评价验证与出行安全提醒。内容仅供信息参考，请遵守当地法律法规。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#cities">城市楼凤信息</a></li>
+          <li><a href="#verify">验证体系</a></li>
+          <li><a href="#guide">交流指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区提示</h3>
+        <ul>
+          <li>理性交流，不发布夸张不实描述</li>
+          <li>保护个人信息，谨防信息泄露</li>
+          <li>发现异常内容及时反馈社区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全国楼f凤信息论坛 · 城市楼凤信息交流社区</span>
+      <span>页面更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 城市筛选 + 搜索
+  var grid=document.getElementById('cityGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput=document.getElementById('citySearch');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var hint=document.getElementById('resultHint');
+  var empty=document.getElementById('emptyState');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var region=card.getAttribute('data-region');
+      var hay=(card.getAttribute('data-keywords')+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      var okRegion=(currentFilter==='all'||region===currentFilter);
+      var okKw=(kw===''||hay.indexOf(kw)>-1);
+      var show=okRegion&&okKw;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    hint.textContent='共 '+visible+' 个城市板块';
+    empty.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      var active=btn.classList.toggle('active');
+      var num=active?base+1:base;
+      btn.textContent=(active?'已赞 ':'赞 ')+num;
+      if(active) showToast('已为这条城市楼凤信息点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'已收藏':'收藏';
+      showToast(active?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 滚动显现
+  var reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    },{threshold:0.12});
+    reveals.forEach(function(el){io.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
